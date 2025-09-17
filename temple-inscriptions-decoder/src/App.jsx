@@ -7,6 +7,8 @@ import MapPage from "./pages/MapPage";
 import Chatbot from "./pages/Chatbot";
 import About from "./pages/About";
 import Profile from "./pages/Profile";
+import MonumentDetail from "./pages/MonumentDetail";
+import ScanTranslate from "./pages/ScanTranslate";
 
 
 export default function App() {
@@ -15,11 +17,13 @@ export default function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/scan" element={<Scan />} />
+        
         <Route path="/map" element={<MapPage />} />
         <Route path="/chatbot" element={<Chatbot />} />
         <Route path="/about" element={<About />} />
          <Route path="/profile" element={<Profile />} />
+         <Route path="/monument/:id" element={<MonumentDetail />} />
+         <Route path="/scan" element={<ScanTranslate />} />
       </Routes>
     </Router>
   );
